@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drift-aware-eval-harness"
+version = "0.1.0"
+description = "Covariate shift detection and sliding-window calibration drift monitor for production LLM routing."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "mypy>=1.11"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
